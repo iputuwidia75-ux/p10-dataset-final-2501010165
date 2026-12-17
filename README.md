@@ -4,9 +4,6 @@
 - **NIM:** 2501010165
 - **Mata kuliah:** Akuisisi dan Manajemen Data (BIFP-243), Kelas F, INSTIKI
 
-## Tentang tugas ini
-
-Di tugas ini saya merapikan data penjualan tiket event budaya di Bali, lalu membuat dokumentasinya. Datanya adalah data latihan fiktif dari dosen.
 
 ## Masalah pada data awal
 
