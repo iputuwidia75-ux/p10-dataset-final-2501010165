@@ -71,7 +71,7 @@ p10-dataset-final-2501010165/
 │   ├── interim/      data yang sudah dibersihkan
 │   ├── processed/    data yang sudah ditambah kolom baru
 │   └── final/        hasil akhir dan database
-├── docs/             dokumentasi event budaya
+├── docs/             dokumentasi event budaya dan ERD
 │   ├── kunjungan_wisata/
 │   └── pertemuan_11/
 ├── notebooks/        kode beserta hasilnya
@@ -86,7 +86,7 @@ p10-dataset-final-2501010165/
 | `data/interim` | Menyimpan data setelah dibersihkan. | `transaksi_bersih.csv` (60 baris, 8 kolom), `event_budaya_bersih.csv` (150 baris, 12 kolom) |
 | `data/processed` | Menyimpan data wisata setelah ditambah kolom baru. | `transaksi_transformed.csv` (26 kolom) dan dua rekap per tempat wisata |
 | `data/final` | Hasil akhir yang siap dipakai. Pakai yang versi 1.0.1. | dataset wisata dan event budaya versi 1.0.0 dan 1.0.1, ditambah dua database |
-| `docs` | Menjelaskan arti data dan apa saja yang sudah saya ubah. | data dictionary, metadata, CHANGELOG, catatan pembersihan, dan bukti verifikasi |
+| `docs` | Menjelaskan arti data dan apa saja yang sudah saya ubah. | data dictionary, metadata, CHANGELOG, catatan pembersihan, ERD, dan bukti verifikasi |
 | `notebooks` | Kode dari awal sampai akhir, lengkap dengan hasilnya. | 3 notebook |
 | `reports/figures` | Menyimpan grafik. | 3 grafik wisata dan 3 grafik event budaya |
 | `src` | Menyimpan kode SQL Pertemuan 11. | 3 berkas SQL buatan saya, dan folder `praktikum` yang berisi SQL dari dosen |
@@ -148,7 +148,11 @@ Kedua data saya masukkan ke database SQLite. Data event budaya saya pecah menjad
 | `transaksi_tiket` | 150 |
 | `komentar` | 150 |
 
-Saya juga mencoba memasukkan 12 data yang sengaja salah, misalnya jumlah tiket nol. Semuanya ditolak oleh database. Gambar ERD, hasil uji, dan hasil query ada di [penjelasan Pertemuan 11](docs/pertemuan_11/README.md).
+Saya juga mencoba memasukkan 12 data yang sengaja salah, misalnya jumlah tiket nol. Semuanya ditolak oleh database. Hasil uji dan hasil query ada di [penjelasan Pertemuan 11](docs/pertemuan_11/README.md).
+
+Hubungan antartabelnya bisa dilihat di ERD berikut (file Draw.io: [erd.drawio](docs/erd.drawio)):
+
+![ERD tiket event budaya](docs/erd.png)
 
 ## 6. Jawaban soal Modul 10
 
