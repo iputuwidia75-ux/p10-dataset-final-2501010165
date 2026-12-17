@@ -8,8 +8,6 @@ Tentang tugas ini
 
 Di tugas ini saya merapikan data penjualan tiket event budaya di Bali, lalu membuat dokumentasinya
 
-Datanya berasal dari dosen dan merupakan data latihan fiktif, jadi bukan data penjualan tiket yang sebenarnya. Isinya 150 transaksi dari 1 Maret sampai 26 Agustus 2026.
-
 Masalah pada data awal
 
 Waktu pertama dibuka, datanya belum rapi:
@@ -42,4 +40,3 @@ Hasil verifikasi dokumentasi: 13 dari 13 butir OK.
 
 ![Hasil verifikasi](docs/verifikasi.png)
 
-Cara menjalankan: buka notebook di folder `notebooks/`, lalu jalankan semua sel dari atas ke bawah (Python 3 dan pandas).
