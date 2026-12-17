@@ -1,0 +1,31 @@
+{
+  "dibuat": "2026-12-17T23:01:26",
+  "sumber": "data/raw/event_budaya_latihan.csv",
+  "jumlah_baris": 150,
+  "jumlah_kolom_awal": 10,
+  "jumlah_kolom_akhir": 24,
+  "kolom_baru": [
+    "jenis_tiket_raw",
+    "asal_pengunjung_raw",
+    "komentar_bersih",
+    "komentar_token",
+    "bulan",
+    "hari",
+    "akhir_pekan",
+    "high_season",
+    "total_bayar",
+    "kategori_durasi",
+    "segmen_pembelian",
+    "jumlah_kata",
+    "total_bayar_minmax",
+    "total_bayar_z"
+  ],
+  "langkah": [
+    "menyamakan jenis_tiket dan asal_pengunjung (mapping_kategori.json)",
+    "membaca dua format tanggal",
+    "merapikan komentar",
+    "menambah 8 fitur turunan",
+    "membuat format wide dan long",
+    "min-max dan z-score total_bayar (scaler_params.json)"
+  ]
+}

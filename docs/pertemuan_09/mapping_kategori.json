@@ -1,0 +1,19 @@
+{
+  "mapping": {
+    "jenis_tiket": {
+      "pelajar": "Pelajar",
+      "student": "Pelajar",
+      "reguler": "Reguler",
+      "vip": "VIP"
+    },
+    "asal_pengunjung": {
+      "domestik": "Domestik",
+      "lokal": "Domestik",
+      "mancanegara": "Mancanegara",
+      "turis asing": "Mancanegara",
+      "wna": "Mancanegara"
+    }
+  },
+  "pra_proses": "str.strip() lalu str.lower() sebelum dicocokkan",
+  "nilai_tidak_dikenal": "Tidak Diketahui (baris tidak dibuang supaya bisa diperiksa)"
+}
