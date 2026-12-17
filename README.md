@@ -92,6 +92,8 @@ p10-dataset-final-2501010165/
 | `reports/figures` | Menyimpan grafik. | 3 grafik wisata dan 3 grafik event budaya |
 | `src` | Menyimpan kode SQL Pertemuan 11. | 3 berkas SQL buatan saya, dan folder `praktikum` yang berisi SQL dari dosen |
 
+Setiap folder utama juga punya README singkat yang menjelaskan isi berkasnya.
+
 ## 4. Urutan pengerjaan
 
 | Urutan | Notebook | Data yang dipakai | Hasilnya |
