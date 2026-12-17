@@ -4,7 +4,6 @@
 - **NIM:** 2501010165
 - **Mata kuliah:** Akuisisi dan Manajemen Data (BIFP-243), Kelas F, INSTIKI
 
-
 ## Masalah pada data awal
 
 Waktu pertama dibuka, datanya belum rapi:
@@ -22,6 +21,7 @@ Waktu pertama dibuka, datanya belum rapi:
 5. Menambahkan kolom baru, misalnya total harga, nama hari, dan penanda akhir pekan.
 6. Membuat penjelasan untuk setiap kolom, identitas dataset, dan catatan perubahan.
 7. Mengecek ulang semua dokumentasi.
+8. Membuat grafik dari dataset final.
 
 Data asli dari dosen tidak saya ubah. Tulisan asli jenis tiket dan asal pengunjung juga masih saya simpan di kolom yang berakhiran `_raw`.
 
@@ -53,6 +53,22 @@ Hasilnya **13 dari 13 butir OK**. Ini tangkapan layarnya:
 
 ![Hasil verifikasi](docs/verifikasi.png)
 
+## Grafik
+
+Grafik ini saya buat dari dataset final versi terbaru (Langkah 8 di notebook).
+
+**1. Jumlah tiket per event.** Festival Layang-Layang paling banyak, yaitu 145 tiket. Paling sedikit Sanur Village Festival, 112 tiket.
+
+![Jumlah tiket per event](reports/figures/01_tiket_per_event.png)
+
+**2. Jumlah tiket per bulan.** Paling banyak untuk event di bulan Mei, yaitu 151 tiket. Data Agustus hanya sampai tanggal 26.
+
+![Jumlah tiket per bulan](reports/figures/02_tiket_per_bulan.png)
+
+**3. Jenis tiket sebelum dan sesudah dirapikan.** Awalnya ada 8 penulisan, sekarang menjadi 3 kategori. Jumlah datanya tetap 150.
+
+![Jenis tiket sebelum dan sesudah](reports/figures/03_jenis_tiket_sebelum_sesudah.png)
+
 ## Isi folder
 
 | Berkas | Isi |
@@ -68,6 +84,7 @@ Hasilnya **13 dari 13 butir OK**. Ini tangkapan layarnya:
 | `docs/mapping_kategori.json` | daftar penyeragaman kategori |
 | `docs/peta_nama_kolom.json` | daftar nama kolom lama dan baru |
 | `docs/verifikasi.png` | tangkapan layar hasil verifikasi |
+| `reports/figures/` | grafik dari dataset final |
 | `notebooks/10_dataset_final_event_budaya.ipynb` | proses dari awal sampai akhir |
 
 ## Cara menjalankan
