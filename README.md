@@ -14,15 +14,13 @@ Semua data di sini adalah data latihan fiktif dari dosen.
 
 Saya mendapat data yang masih berantakan, lalu merapikannya sampai siap dipakai orang lain. Setelah rapi, saya tambahkan penjelasan supaya orang yang membukanya langsung paham isinya.
 
-Repo ini punya tiga bagian:
+Ada dua data yang saya olah: **kunjungan wisata** dan **tiket event budaya**. Semua kodenya ada di tiga notebook:
 
-| Bagian | Data | Letaknya |
-|---|---|---|
-| **Proyek kunjungan wisata** (Pertemuan 8 sampai 10) | 60 transaksi wisata | [proyek_kunjungan_wisata](proyek_kunjungan_wisata) |
-| **Latihan Modul 10** | 150 tiket event budaya | folder `data`, `docs`, `notebooks`, dan `reports` |
-| **Database** (Pertemuan 11) | kedua data di atas | [pertemuan_11_sqlite](pertemuan_11_sqlite) |
-
-Kalau baru pertama membuka repo ini, mulai dari proyek kunjungan wisata.
+| Notebook | Isinya |
+|---|---|
+| [08_09_10_kunjungan_wisata](notebooks/08_09_10_kunjungan_wisata.ipynb) | Pertemuan 8 sampai 10 memakai data kunjungan wisata |
+| [10_dataset_final_event_budaya](notebooks/10_dataset_final_event_budaya.ipynb) | latihan Modul 10 memakai data tiket event budaya |
+| [11_sqlite](notebooks/11_sqlite.ipynb) | Pertemuan 11, memasukkan kedua data ke database |
 
 ## 2. Proyek kunjungan wisata
 
@@ -50,9 +48,9 @@ Data awalnya berisi 69 baris catatan kunjungan ke Pantai Kuta, Sanur, Tanah Lot,
 
 Pantai Kuta paling banyak dikunjungi, yaitu 4.209 orang. Tanah Lot paling sedikit, 1.746 orang.
 
-![Jumlah pengunjung per destinasi](proyek_kunjungan_wisata/reports/figures/01_pengunjung_per_destinasi.png)
+![Jumlah pengunjung per destinasi](reports/figures/01_pengunjung_per_destinasi.png)
 
-Grafik lain dan bukti pengecekannya ada di [README proyek](proyek_kunjungan_wisata/README.md).
+Grafik lain dan bukti pengecekannya ada di [penjelasan kunjungan wisata](docs/kunjungan_wisata/README.md).
 
 ## 3. Latihan Modul 10: tiket event budaya
 
@@ -95,21 +93,20 @@ Festival Layang-Layang menjual tiket paling banyak, yaitu 145. Event di bulan Me
 
 Data yang sudah rapi saya masukkan ke database SQLite. Data event budaya saya pecah menjadi 4 tabel supaya tidak ada informasi yang ditulis berulang.
 
-Saya juga mencoba memasukkan 12 data yang sengaja salah, dan semuanya ditolak. Penjelasan lengkapnya ada di [README Pertemuan 11](pertemuan_11_sqlite/README.md).
+Saya juga mencoba memasukkan 12 data yang sengaja salah, dan semuanya ditolak. Penjelasan lengkapnya ada di [penjelasan Pertemuan 11](docs/pertemuan_11/README.md).
 
 ## 5. Isi setiap folder
-
-Susunan foldernya sama untuk proyek wisata dan event budaya:
 
 | Folder | Isinya |
 |---|---|
 | `data/raw` | data asli dari dosen, tidak saya ubah |
 | `data/interim` | data yang sudah dibersihkan |
-| `data/processed` | data yang sudah ditambah kolom baru (hanya di proyek wisata) |
-| `data/final` | hasil akhir, pakai yang versi 1.0.1 |
-| `docs` | penjelasan data dan catatan pengerjaan |
+| `data/processed` | data wisata yang sudah ditambah kolom baru |
+| `data/final` | hasil akhir (pakai yang versi 1.0.1) dan file database |
+| `docs` | dokumentasi event budaya, ditambah folder `kunjungan_wisata` dan `pertemuan_11` |
 | `notebooks` | kode beserta hasilnya |
 | `reports/figures` | grafik |
+| `src` | kode SQL Pertemuan 11. Folder `praktikum` berisi SQL dari dosen |
 
 ## 6. Cara menjalankan
 
