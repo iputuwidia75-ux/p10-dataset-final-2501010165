@@ -1,8 +1,21 @@
-# Tugas P10: Dataset Final Tiket Event Budaya Bali
+# Tugas Pertemuan 10: Dataset Final
 
 - **Nama:** Ni Putu Widia Novita Kirani
 - **NIM:** 2501010165
 - **Mata kuliah:** Akuisisi dan Manajemen Data (BIFP-243), Kelas F, INSTIKI
+
+Repo ini berisi dua bagian:
+
+| Bagian | Data | Lokasi |
+|---|---|---|
+| **1. Proyek kunjungan wisata** (Pertemuan 8 sampai 10) | transaksi wisata, 60 baris | **[buka folder proyek_kunjungan_wisata](proyek_kunjungan_wisata)** |
+| **2. Tugas dan latihan Modul 10** | tiket event budaya, 150 baris | dijelaskan di bawah |
+
+Kedua data adalah data latihan fiktif dari dosen.
+
+---
+
+# Bagian 2: Dataset Final Tiket Event Budaya Bali
 
 ## Masalah pada data awal
 
