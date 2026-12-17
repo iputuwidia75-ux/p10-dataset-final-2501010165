@@ -17,7 +17,11 @@ Kedua data adalah data latihan fiktif dari dosen.
 
 ## ERD
 
-![ERD](erd.png)
+![ERD](../erd.png)
+
+ERD ini dibuat dalam format Draw.io. File aslinya [erd.drawio](../erd.drawio), bisa dibuka lagi di [app.diagrams.net](https://app.diagrams.net).
+
+Cara membaca tandanya: **PK** adalah kunci utama, **FK** menghubungkan ke tabel lain, dan **UQ** berarti isinya tidak boleh kembar.
 
 - Satu **event** bisa punya banyak transaksi.
 - Satu **jenis tiket** dipakai di banyak transaksi.
@@ -54,7 +58,8 @@ Saya mencoba 12 perintah yang sengaja salah, misalnya jumlah tiket nol, tanggal 
 | `src/praktikum/` | berkas SQL dari dosen |
 | `data/final/event_budaya.db` | database tugas |
 | `data/final/kunjungan_wisata.db` | database praktikum |
-| `docs/pertemuan_11/` | ERD, hasil uji, dan grafik |
+| `docs/erd.png` dan `docs/erd.drawio` | gambar ERD dan file Draw.io-nya |
+| `docs/pertemuan_11/` | hasil uji dan grafik |
 
 ## Cara menjalankan
 
