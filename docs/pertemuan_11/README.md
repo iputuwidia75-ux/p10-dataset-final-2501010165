@@ -15,6 +15,18 @@ Di sini saya memindahkan dataset dari CSV ke database, supaya datanya tidak beru
 
 Kedua data adalah data latihan fiktif dari dosen.
 
+## Jawaban soal
+
+| Nomor | Yang diminta | Jawaban saya |
+|---|---|---|
+| 1 | ERD minimal 3 entitas, dibuat di Draw.io | 4 entitas |
+| 2 | PK dan FK, minimal 5 CHECK, minimal 3 index | 4 PK, 3 FK, 9 CHECK, dan 3 index |
+| 3 | Minimal 5 data salah ditolak | 12 data ditolak |
+| 4 | Minimal 5 query (JOIN, GROUP BY, window function) | 6 query |
+| 5 | Penjelasan 1NF, 2NF, dan 3NF | ada di bawah, buktinya di notebook bagian B2 |
+
+Dataset yang dipakai adalah hasil Pertemuan 10, yaitu tiket event budaya versi 1.0.1.
+
 ## ERD
 
 ![ERD](../erd.png)
@@ -37,7 +49,7 @@ Buktinya ada di notebook bagian B2.
 
 ## Uji data salah
 
-Saya mencoba 12 perintah yang sengaja salah, misalnya jumlah tiket nol, tanggal dengan format salah, dan kabupaten di luar Bali. Hasilnya **12 dari 12 ditolak**. Daftarnya ada di [hasil_uji_constraint.csv](hasil_uji_constraint.csv).
+Saya mencoba 12 perintah yang sengaja salah, misalnya jumlah tiket nol, tanggal dengan format salah, dan kabupaten di luar Bali. Hasilnya **12 dari 12 ditolak**. Sebaliknya, satu data yang benar saya coba juga dan diterima. Daftarnya ada di [hasil_uji_constraint.csv](hasil_uji_constraint.csv).
 
 ## Hasil query
 
