@@ -1,0 +1,40 @@
+{
+  "judul": "Dataset Kunjungan Wisata Hasil Praktikum BIFP-243",
+  "deskripsi": "Dataset transaksi kunjungan objek wisata di Bali hasil pembersihan (Pertemuan 8) dan transformasi (Pertemuan 9) pada praktikum Akuisisi dan Manajemen Data.",
+  "versi": "1.0.1",
+  "penanggung_jawab": {
+    "nama": "Ni Putu Widia Novita Kirani",
+    "nim": "2501010165",
+    "email": "iputuwidia75@gmail.com"
+  },
+  "institusi": "INSTIKI - Program Studi Informatika",
+  "sumber_data": [
+    {
+      "nama": "Transaksi kunjungan objek wisata Bali (mentah) - Data contoh FIKTIF untuk praktikum BIFP-243 (disimulasikan sebagai ekspor formulir input petugas loket)",
+      "url": "https://drive.google.com/drive/folders/1ki0ZddC3qJvEAQ682lqJphB3BLd8fgyj",
+      "metode": "ekspor CSV dari formulir input, tanpa pengolahan",
+      "tanggal_akuisisi": "2026-12-11",
+      "lisensi": "hanya untuk keperluan pembelajaran",
+      "checksum_sha256": "f75f0e65b9de351ee694af1bf5d6fb05a7ea165f7f0ce69f80878fb5a2884673"
+    }
+  ],
+  "periode_cakupan": {
+    "mulai": "2026-01-01",
+    "selesai": "2026-03-01"
+  },
+  "jumlah_record": 60,
+  "jumlah_kolom": 26,
+  "format_berkas": [
+    "csv"
+  ],
+  "lisensi_dataset": "Hanya untuk keperluan pembelajaran (mengikuti lisensi sumber)",
+  "berisi_data_pribadi": false,
+  "tindakan_privasi": "Data fiktif; tidak ada nama, kontak, atau identitas pengunjung",
+  "batasan_penggunaan": "Hanya mencakup Januari-Maret 2026, sehingga tidak dapat dipakai untuk menyimpulkan pola musiman tahunan.",
+  "waktu_pembuatan": "2026-12-17T13:42:36",
+  "berkas": "data/final/dataset_kunjungan_wisata_v1.0.1.csv",
+  "checksum_sha256": "82415cc49a81e32f133d6723b6ef6f01f245dfec8f48c6608c7b1e4d24664d5f",
+  "data_dictionary": "docs/kunjungan_wisata/data_dictionary.csv",
+  "riwayat_transformasi": "docs/kunjungan_wisata/catatan_transformasi.json",
+  "cara_sitasi": "Kirani, N. P. W. N. (2026). Dataset Kunjungan Wisata Praktikum BIFP-243, versi 1.0.1. INSTIKI."
+}
