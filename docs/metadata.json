@@ -1,0 +1,44 @@
+{
+  "judul": "Dataset Tiket Event Budaya Bali",
+  "deskripsi": "Transaksi tiket event budaya di Bali hasil pembersihan dan transformasi data latihan mata kuliah BIFP-243.",
+  "versi": "1.0.1",
+  "penanggung_jawab": {
+    "nama": "Ni Putu Widia Novita Kirani",
+    "nim": "2501010165",
+    "email": "iputuwidia75@gmail.com"
+  },
+  "institusi": "INSTIKI - Program Studi Informatika",
+  "sumber_data": [
+    {
+      "nama": "event_budaya_latihan.csv (data latihan fiktif dari dosen pengampu BIFP-243)",
+      "url": "https://drive.google.com/drive/folders/1ki0ZddC3qJvEAQ682lqJphB3BLd8fgyj",
+      "metode": "diunduh dari folder praktikum Google Drive",
+      "lisensi": "tidak dicantumkan pada berkas sumber; dipakai untuk keperluan praktikum",
+      "checksum_sha256": "49aa25658f7f3b2ce08bd0e77fcc0482fe2f9720a4f9bbd39a82188f37f0583f"
+    }
+  ],
+  "periode_cakupan": {
+    "mulai": "2026-03-01",
+    "selesai": "2026-08-26"
+  },
+  "cakupan_wilayah": [
+    "Badung",
+    "Denpasar",
+    "Gianyar"
+  ],
+  "jumlah_record": 150,
+  "jumlah_kolom": 19,
+  "format_berkas": [
+    "csv"
+  ],
+  "lisensi_dataset": "CC BY-NC 4.0",
+  "berisi_data_pribadi": false,
+  "tindakan_privasi": "Data fiktif; tidak ada nama, kontak, atau identitas pengunjung",
+  "batasan_penggunaan": "Data latihan fiktif, tidak boleh dipakai untuk menyimpulkan kondisi event sebenarnya. Hanya mencakup 2026-03-01 s.d. 2026-08-26. Harga tidak selalu sejalan dengan kelas tiket (ada VIP yang lebih murah daripada Reguler).",
+  "waktu_pembuatan": "2026-12-17T07:42:51",
+  "berkas": "data/final/dataset_tiket_event_budaya_v1.0.1.csv",
+  "checksum_sha256": "76e23f4c9bef057934669b54c11ab977957333584bb77d3afbbb88391e84517c",
+  "data_dictionary": "docs/data_dictionary.csv",
+  "riwayat_transformasi": "docs/cleaning_log.csv",
+  "cara_sitasi": "Kirani, N. P. W. N. (2026). Dataset Tiket Event Budaya Bali, versi 1.0.1. INSTIKI."
+}

@@ -1,0 +1,21 @@
+{
+  "id_tiket": "id_tiket",
+  "tanggal_event": "tanggal_event",
+  "nama_event": "nama_event",
+  "kabupaten": "kabupaten",
+  "jenis_tiket": "jenis_tiket",
+  "jenis_tiket_raw": "jenis_tiket_raw",
+  "asal_pengunjung": "asal_pengunjung",
+  "asal_pengunjung_raw": "asal_pengunjung_raw",
+  "jumlah_tiket": "jumlah_tiket",
+  "harga_satuan": "harga_satuan",
+  "total_harga": "total_harga",
+  "durasi_menit": "durasi_menit",
+  "bulan": "bulan",
+  "hari": "hari",
+  "is_akhir_pekan": "is_akhir_pekan",
+  "is_high_season": "is_high_season",
+  "komentar": "komentar",
+  "komentar_bersih": "komentar_bersih",
+  "n_kata": "n_kata"
+}

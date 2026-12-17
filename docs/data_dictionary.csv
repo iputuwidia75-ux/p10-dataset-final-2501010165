@@ -1,0 +1,20 @@
+nama_kolom,tipe_data,satuan,definisi,rentang_nilai,contoh_nilai,n_missing,pct_missing,n_unik,wajib_isi,sumber_kolom
+id_tiket,object,-,Kode unik setiap transaksi pembelian tiket,"TK1000, TK1001, TK1002, TK1003, TK1004 ...",TK1000,0,0.0,150,True,mentah
+tanggal_event,datetime64[ns],tanggal,Tanggal pelaksanaan event yang dihadiri (YYYY-MM-DD),2026-03-01 - 2026-08-26,2026-08-01,0,0.0,100,True,mentah
+nama_event,object,-,Nama event budaya yang tiketnya dibeli,"Festival Seni Badung, Festival Layang-Layang, Ubud Writers Festival, Pesta Kesenian Bali, Sanur Village Festival",Festival Seni Badung,0,0.0,5,True,mentah
+kabupaten,object,-,Kabupaten/kota di Bali tempat event berlangsung,"Badung, Denpasar, Gianyar",Badung,0,0.0,3,True,mentah
+jenis_tiket,object,-,"Kelas tiket setelah diseragamkan: VIP, Reguler, atau Pelajar (Student dianggap Pelajar)","VIP, Reguler, Pelajar",VIP,0,0.0,3,True,turunan
+jenis_tiket_raw,object,-,"Tulisan kelas tiket apa adanya dari sumber, disimpan untuk penelusuran","VIP, REGULER, vip , Reguler, Student ...",VIP,0,0.0,8,True,mentah
+asal_pengunjung,object,-,"Asal pengunjung setelah diseragamkan: Domestik (termasuk lokal) atau Mancanegara (termasuk WNA, Turis Asing)","Mancanegara, Domestik",Mancanegara,0,0.0,2,True,turunan
+asal_pengunjung_raw,object,-,"Tulisan asal pengunjung apa adanya dari sumber, disimpan untuk penelusuran","Turis Asing, domestik , WNA, Domestik, Mancanegara ...",Turis Asing,0,0.0,6,True,mentah
+jumlah_tiket,Int64,tiket,Banyaknya tiket yang dibeli dalam satu transaksi,1 - 8,8,0,0.0,8,True,mentah
+harga_satuan,Int64,IDR/tiket,Harga satu lembar tiket pada transaksi,50000 - 250000,75000,0,0.0,4,True,mentah
+total_harga,Int64,IDR,"Nilai transaksi: jumlah_tiket dikali harga_satuan, tanpa potongan atau biaya lain",50000 - 2000000,600000,0,0.0,24,True,turunan
+durasi_menit,Int64,menit,Durasi dalam menit yang tercatat pada transaksi; sumber tidak menjelaskan apakah ini lama acara atau lama kunjungan,50 - 237,229,0,0.0,105,True,mentah
+bulan,int32,bulan (1-12),Bulan pelaksanaan event,3 - 8,8,0,0.0,6,True,turunan
+hari,object,-,Nama hari pelaksanaan event dalam bahasa Indonesia,"Sabtu, Kamis, Rabu, Selasa, Minggu ...",Sabtu,0,0.0,7,True,turunan
+is_akhir_pekan,bool,boolean,True bila event berlangsung pada Sabtu atau Minggu,"False, True",True,0,0.0,2,True,turunan
+is_high_season,bool,boolean,"True bila event berlangsung pada musim ramai wisata Bali (Juli, Agustus, Desember)","False, True",True,0,0.0,2,True,turunan
+komentar,object,-,Komentar pengunjung tentang event; hanya spasi berlebih yang dirapikan,"Harga tiket pelajar sangat membantu., Sound system kurang jelas :(, Pertunjukannya KEREN!!! wajib nonton lagi., Tempat duduk penuh, panas sekali..., antrean panjang, tapi tarian Legong memukau",Harga tiket pelajar sangat membantu.,0,0.0,5,True,mentah
+komentar_bersih,object,-,"Komentar dalam huruf kecil tanpa tanda baca, siap untuk analisis teks","harga tiket pelajar sangat membantu, sound system kurang jelas, pertunjukannya keren wajib nonton lagi, tempat duduk penuh panas sekali, antrean panjang tapi tarian legong memukau",harga tiket pelajar sangat membantu,0,0.0,5,True,turunan
+n_kata,Int64,kata,Banyaknya kata pada komentar_bersih,4 - 6,5,0,0.0,3,True,turunan

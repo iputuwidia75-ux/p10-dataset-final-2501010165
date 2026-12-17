@@ -1,0 +1,10 @@
+langkah,baris_terdampak,alasan
+hapus duplikat penuh,0,baris yang sama persis terhitung ganda
+hapus id_tiket ganda,0,id_tiket harus unik; data pertama dipertahankan
+rapikan spasi id_tiket,0,spasi berlebih
+rapikan spasi nama_event,0,spasi berlebih
+rapikan spasi kabupaten,0,spasi berlebih
+rapikan spasi komentar,26,spasi berlebih
+seragamkan tanggal_event,49,DD/MM/YYYY diubah ke YYYY-MM-DD
+normalisasi jenis_tiket,92,ejaan berbeda untuk arti yang sama
+normalisasi asal_pengunjung,108,ejaan berbeda untuk arti yang sama

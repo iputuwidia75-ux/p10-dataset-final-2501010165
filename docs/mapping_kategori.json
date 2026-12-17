@@ -1,0 +1,15 @@
+{
+  "jenis_tiket": {
+    "vip": "VIP",
+    "reguler": "Reguler",
+    "pelajar": "Pelajar",
+    "student": "Pelajar"
+  },
+  "asal_pengunjung": {
+    "domestik": "Domestik",
+    "lokal": "Domestik",
+    "mancanegara": "Mancanegara",
+    "wna": "Mancanegara",
+    "turis asing": "Mancanegara"
+  }
+}
