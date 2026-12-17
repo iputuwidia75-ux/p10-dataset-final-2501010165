@@ -1,108 +1,125 @@
-# Tugas Pertemuan 10: Dataset Final
+# Tugas Pertemuan 10: dari Data Mentah sampai Dataset Final
 
-- **Nama:** Ni Putu Widia Novita Kirani
-- **NIM:** 2501010165
-- **Mata kuliah:** Akuisisi dan Manajemen Data (BIFP-243), Kelas F, INSTIKI
+| | |
+|---|---|
+| **Nama** | Ni Putu Widia Novita Kirani |
+| **NIM** | 2501010165 |
+| **Program studi** | Informatika, INSTIKI (Kelas F) |
+| **Mata kuliah** | BIFP-243 Akuisisi dan Manajemen Data |
+| **Dosen** | Dr. I Gede Totok Suryawan, S.Kom., M.T. |
 
-Repo ini berisi tiga bagian:
+Semua data di sini adalah data latihan fiktif dari dosen.
 
-| Bagian | Data | Lokasi |
+## 1. Tugas ini tentang apa?
+
+Saya mendapat data yang masih berantakan, lalu merapikannya sampai siap dipakai orang lain. Setelah rapi, saya tambahkan penjelasan supaya orang yang membukanya langsung paham isinya.
+
+Repo ini punya tiga bagian:
+
+| Bagian | Data | Letaknya |
 |---|---|---|
-| **1. Proyek kunjungan wisata** (Pertemuan 8 sampai 10) | transaksi wisata, 60 baris | **[buka folder proyek_kunjungan_wisata](proyek_kunjungan_wisata)** |
-| **2. Tugas dan latihan Modul 10** | tiket event budaya, 150 baris | dijelaskan di bawah |
-| **3. Database SQLite** (Pertemuan 11) | kedua data di atas | **[buka folder pertemuan_11_sqlite](pertemuan_11_sqlite)** |
+| **Proyek kunjungan wisata** (Pertemuan 8 sampai 10) | 60 transaksi wisata | [proyek_kunjungan_wisata](proyek_kunjungan_wisata) |
+| **Latihan Modul 10** | 150 tiket event budaya | folder `data`, `docs`, `notebooks`, dan `reports` |
+| **Database** (Pertemuan 11) | kedua data di atas | [pertemuan_11_sqlite](pertemuan_11_sqlite) |
 
-Kedua data adalah data latihan fiktif dari dosen.
+Kalau baru pertama membuka repo ini, mulai dari proyek kunjungan wisata.
 
----
+## 2. Proyek kunjungan wisata
 
-# Bagian 2: Dataset Final Tiket Event Budaya Bali
+### Masalah di data awal
 
-## Masalah pada data awal
+Data awalnya berisi 69 baris catatan kunjungan ke Pantai Kuta, Sanur, Tanah Lot, dan Ubud Palace. Ini yang membuatnya belum bisa dipakai:
 
-Waktu pertama dibuka, datanya belum rapi:
+| Masalah | Contohnya |
+|---|---|
+| Nama tempat ditulis berbeda-beda | `SANUR`, `  sanur `, `Pantai  Kuta ` |
+| Tanggal punya tiga format | `2026-02-19`, `12/01/2026`, `2026/01/10` |
+| Angka bercampur tulisan | `127 orang`, `Rp 4.854.964` |
+| Ada data ganda | 4 baris sama persis, 2 nomor transaksi dicatat dua kali |
+| Ada baris yang bukan transaksi | baris percobaan, jumlah pengunjung `-1`, tanggal kosong |
 
-- Format tanggal campur. Ada yang `2026-08-01`, ada juga yang `24/05/2026`.
-- Jenis tiket ditulis berbeda-beda. Contohnya `VIP` dan `vip`, atau `Pelajar` dan `Student`.
-- Asal pengunjung juga tidak seragam. Contohnya `WNA`, `Turis Asing`, dan `Mancanegara`, padahal maksudnya sama.
+### Yang saya kerjakan
 
-## Yang saya lakukan
+**Pertemuan 8, membersihkan data.** Saya merapikan nama tempat, tanggal, angka, dan kategori. Sebanyak 9 baris dihapus: 4 data ganda, 3 baris yang bukan transaksi, dan 2 nomor yang dicatat dua kali. Sisanya 60 baris.
 
-1. Mengecek data ganda dan data kosong. Hasilnya tidak ada.
-2. Menyamakan 49 tanggal ke format tahun-bulan-hari.
-3. Merapikan jenis tiket menjadi 3: VIP, Reguler, dan Pelajar.
-4. Merapikan asal pengunjung menjadi 2: Domestik dan Mancanegara.
-5. Menambahkan kolom baru, misalnya total harga, nama hari, dan penanda akhir pekan.
-6. Membuat penjelasan untuk setiap kolom, identitas dataset, dan catatan perubahan.
-7. Mengecek ulang semua dokumentasi.
-8. Membuat grafik dari dataset final.
+**Pertemuan 9, menambah informasi.** Dari data yang sudah bersih, saya membuat kolom baru seperti nama hari, akhir pekan, dan tingkat keramaian. Jumlah kolomnya bertambah dari 8 menjadi 26.
 
-Data asli dari dosen tidak saya ubah. Tulisan asli jenis tiket dan asal pengunjung juga masih saya simpan di kolom yang berakhiran `_raw`.
+**Pertemuan 10, membuat dataset final.** Saya menyimpan hasil akhirnya dan menulis dokumentasinya. Semua pengecekan lolos, 13 dari 13.
 
-## Jawaban soal
+### Hasilnya
 
-### 1. Data dictionary
+Pantai Kuta paling banyak dikunjungi, yaitu 4.209 orang. Tanah Lot paling sedikit, 1.746 orang.
 
-Ada di [docs/data_dictionary.csv](docs/data_dictionary.csv). Semua 19 kolom sudah punya definisi, satuan, dan penanda asal kolom: 10 kolom mentah dan 9 kolom turunan. Kolom yang tidak punya satuan saya isi dengan tanda `-`.
+![Jumlah pengunjung per destinasi](proyek_kunjungan_wisata/reports/figures/01_pengunjung_per_destinasi.png)
 
-### 2. Metadata
+Grafik lain dan bukti pengecekannya ada di [README proyek](proyek_kunjungan_wisata/README.md).
 
-Ada di [docs/metadata.json](docs/metadata.json). Isinya sumber data, periode, jumlah baris dan kolom, versi, lisensi, checksum, penanggung jawab, dan cara sitasi. Sumbernya saya tulis apa adanya, yaitu data latihan `event_budaya_latihan.csv` dari dosen.
+## 3. Latihan Modul 10: tiket event budaya
 
-### 3. CHANGELOG dan versi
+Data ini berisi 150 pembelian tiket event budaya di Bali. Masalahnya mirip: 49 tanggal formatnya berbeda, dan jenis tiket ditulis dengan 8 cara, misalnya `VIP` dan `vip `.
 
-Ada di [docs/CHANGELOG.md](docs/CHANGELOG.md). Versi terbaru adalah **1.0.1**. Ini skenario kenaikan versi untuk dataset saya:
+Setelah dirapikan, jenis tiketnya tinggal tiga: VIP, Reguler, dan Pelajar. Asal pengunjung juga tinggal dua: Domestik dan Mancanegara. Tulisan aslinya tetap saya simpan di kolom yang berakhiran `_raw`.
 
-| Jenis | Versi | Contoh perubahan |
+![Jenis tiket sebelum dan sesudah dirapikan](reports/figures/03_jenis_tiket_sebelum_sesudah.png)
+
+### Jawaban soal
+
+| Yang diminta | Jawaban saya |
+|---|---|
+| Data dictionary | [data_dictionary.csv](docs/data_dictionary.csv), menjelaskan arti dan satuan 19 kolom |
+| Metadata | [metadata.json](docs/metadata.json), berisi sumber, periode, lisensi, dan versi data |
+| CHANGELOG | [CHANGELOG.md](docs/CHANGELOG.md), berisi catatan perubahan setiap versi |
+| Verifikasi | 13 dari 13 butir OK, buktinya di bawah |
+
+### Kapan nomor versinya naik?
+
+| Versi | Artinya | Contoh |
 |---|---|---|
-| MAJOR | 1.0.1 menjadi 2.0.0 | Kolom `harga_satuan` diganti nama menjadi `harga_tiket_idr`, sehingga kode lama akan error |
-| MINOR | 1.0.1 menjadi 1.1.0 | Data event periode berikutnya ditambahkan, kode lama tetap jalan |
-| PATCH | 1.0.0 menjadi 1.0.1 | Nama hari diubah dari bahasa Inggris ke bahasa Indonesia, kolomnya tetap (**sudah dilakukan**) |
+| **1.0.1** (PATCH) | ada isi yang diperbaiki, kolomnya tetap | nama hari diubah ke bahasa Indonesia |
+| **1.1.0** (MINOR) | ada data atau kolom yang ditambah | menambah data event bulan berikutnya |
+| **2.0.0** (MAJOR) | ada kolom yang dihapus atau diganti nama | `harga_satuan` menjadi `harga_tiket_idr` |
 
-Semua nama kolom memakai huruf kecil dan garis bawah (`snake_case`), misalnya `tanggal_event` dan `total_harga`.
+Yang sudah saya lakukan adalah 1.0.1. Dua lainnya hanya contoh.
 
-### 4. Verifikasi dokumentasi
+### Grafik dan bukti pengecekan
 
-Hasilnya **13 dari 13 butir OK**. Ini tangkapan layarnya:
-
-![Hasil verifikasi](docs/verifikasi.png)
-
-## Grafik
-
-Grafik ini saya buat dari dataset final versi terbaru (Langkah 8 di notebook).
-
-**1. Jumlah tiket per event.** Festival Layang-Layang paling banyak, yaitu 145 tiket. Paling sedikit Sanur Village Festival, 112 tiket.
+Festival Layang-Layang menjual tiket paling banyak, yaitu 145. Event di bulan Mei juga paling ramai, 151 tiket.
 
 ![Jumlah tiket per event](reports/figures/01_tiket_per_event.png)
 
-**2. Jumlah tiket per bulan.** Paling banyak untuk event di bulan Mei, yaitu 151 tiket. Data Agustus hanya sampai tanggal 26.
-
 ![Jumlah tiket per bulan](reports/figures/02_tiket_per_bulan.png)
 
-**3. Jenis tiket sebelum dan sesudah dirapikan.** Awalnya ada 8 penulisan, sekarang menjadi 3 kategori. Jumlah datanya tetap 150.
+![Hasil pengecekan dokumentasi](docs/verifikasi.png)
 
-![Jenis tiket sebelum dan sesudah](reports/figures/03_jenis_tiket_sebelum_sesudah.png)
+## 4. Database (Pertemuan 11)
 
-## Isi folder
+Data yang sudah rapi saya masukkan ke database SQLite. Data event budaya saya pecah menjadi 4 tabel supaya tidak ada informasi yang ditulis berulang.
 
-| Berkas | Isi |
+Saya juga mencoba memasukkan 12 data yang sengaja salah, dan semuanya ditolak. Penjelasan lengkapnya ada di [README Pertemuan 11](pertemuan_11_sqlite/README.md).
+
+## 5. Isi setiap folder
+
+Susunan foldernya sama untuk proyek wisata dan event budaya:
+
+| Folder | Isinya |
 |---|---|
-| `data/raw/event_budaya_latihan.csv` | data mentah, tidak diubah |
-| `data/interim/event_budaya_bersih.csv` | hasil pembersihan |
-| `data/final/dataset_tiket_event_budaya_v1.0.0.csv` | dataset final versi pertama |
-| `data/final/dataset_tiket_event_budaya_v1.0.1.csv` | **dataset final terbaru** |
-| `docs/data_dictionary.csv` | arti, satuan, dan asal setiap kolom |
-| `docs/metadata.json` | identitas, sumber, lisensi, dan checksum |
-| `docs/CHANGELOG.md` | riwayat dan skenario kenaikan versi |
-| `docs/cleaning_log.csv` | catatan setiap langkah pembersihan |
-| `docs/mapping_kategori.json` | daftar penyeragaman kategori |
-| `docs/peta_nama_kolom.json` | daftar nama kolom lama dan baru |
-| `docs/verifikasi.png` | tangkapan layar hasil verifikasi |
-| `reports/figures/` | grafik dari dataset final |
-| `notebooks/10_dataset_final_event_budaya.ipynb` | proses dari awal sampai akhir |
+| `data/raw` | data asli dari dosen, tidak saya ubah |
+| `data/interim` | data yang sudah dibersihkan |
+| `data/processed` | data yang sudah ditambah kolom baru (hanya di proyek wisata) |
+| `data/final` | hasil akhir, pakai yang versi 1.0.1 |
+| `docs` | penjelasan data dan catatan pengerjaan |
+| `notebooks` | kode beserta hasilnya |
+| `reports/figures` | grafik |
 
-## Cara menjalankan
+## 6. Cara menjalankan
 
-1. Buka notebook di Google Colab.
+1. Buka file di folder `notebooks` memakai Google Colab.
 2. Klik **Runtime**, lalu **Run all**.
-3. Saat diminta, pilih file `data/raw/event_budaya_latihan.csv`.
+3. Khusus event budaya, pilih file `data/raw/event_budaya_latihan.csv` saat diminta. Dua notebook lainnya mengambil datanya sendiri dari repo ini.
+
+## 7. Yang perlu diketahui
+
+- Karena datanya fiktif, hasilnya tidak menggambarkan keadaan wisata atau event yang sebenarnya.
+- Data wisata hanya sampai 1 Maret 2026, jadi angka bulan Maret terlihat kecil karena baru satu hari.
+- Di data event, ada tiket VIP yang lebih murah dari Reguler. Itu dari data aslinya, jadi tidak saya ubah.
+- Alur proyek wisata mengikuti notebook praktikum dari dosen.
