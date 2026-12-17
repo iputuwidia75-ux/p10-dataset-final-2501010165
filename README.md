@@ -4,12 +4,13 @@
 - **NIM:** 2501010165
 - **Mata kuliah:** Akuisisi dan Manajemen Data (BIFP-243), Kelas F, INSTIKI
 
-Repo ini berisi dua bagian:
+Repo ini berisi tiga bagian:
 
 | Bagian | Data | Lokasi |
 |---|---|---|
 | **1. Proyek kunjungan wisata** (Pertemuan 8 sampai 10) | transaksi wisata, 60 baris | **[buka folder proyek_kunjungan_wisata](proyek_kunjungan_wisata)** |
 | **2. Tugas dan latihan Modul 10** | tiket event budaya, 150 baris | dijelaskan di bawah |
+| **3. Database SQLite** (Pertemuan 11) | kedua data di atas | **[buka folder pertemuan_11_sqlite](pertemuan_11_sqlite)** |
 
 Kedua data adalah data latihan fiktif dari dosen.
 
