@@ -35,7 +35,7 @@
   "berisi_data_pribadi": false,
   "tindakan_privasi": "Data fiktif; tidak ada nama, kontak, atau identitas pengunjung",
   "batasan_penggunaan": "Data latihan fiktif, tidak boleh dipakai untuk menyimpulkan kondisi event sebenarnya. Hanya mencakup 2026-03-01 s.d. 2026-08-26. Harga tidak selalu sejalan dengan kelas tiket (ada VIP yang lebih murah daripada Reguler).",
-  "waktu_pembuatan": "2026-12-17T07:42:51",
+  "waktu_pembuatan": "2026-12-17T12:43:28",
   "berkas": "data/final/dataset_tiket_event_budaya_v1.0.1.csv",
   "checksum_sha256": "76e23f4c9bef057934669b54c11ab977957333584bb77d3afbbb88391e84517c",
   "data_dictionary": "docs/data_dictionary.csv",
